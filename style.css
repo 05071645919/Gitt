@@ -1,0 +1,10 @@
+html,body {
+  margin:0; padding:0; overflow:hidden;
+  background:#000;
+}
+#game { width:100vw; height:100vh; display:block; touch-action:none; }
+#fireBtn {
+  position:fixed; bottom:20px; left:50%; transform:translateX(-50%);
+  padding:14px 32px; font-size:20px;
+  background:#ff1744; color:white; border:none; border-radius:12px;
+}
